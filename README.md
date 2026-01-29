@@ -1,2 +1,2 @@
-# ramvuos
-new and open source OS
+# ramOS
+# ramOS
